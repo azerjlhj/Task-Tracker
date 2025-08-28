@@ -1,0 +1,15 @@
+#wrapper {
+    position: relative;
+    width: 400px;
+    max-width: 100%;
+}
+
+#wrapper input[type="text"] {
+    width: 100%
+}
+
+#wrapper button {
+    position: absolute;
+    right: 0;
+    top: 0;
+}
