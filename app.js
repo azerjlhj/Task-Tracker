@@ -1,9 +1,13 @@
-input = document.querySelector("input")
-addButton = document.querySelector("#addButton");
+const input = document.querySelector("input")
+const addButton = document.querySelector("#addButton");
+const ul = document.querySelector("ul");
 
 const listOfTasks = [];
 
 addButton.addEventListener('click', () => {
     listOfTasks.push(input.value);
+    const newLI = document.createElement('li');
+    ul.appendChild(newLI);
+    newLI.innerText = input.value
     input.value = "";
 });
