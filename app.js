@@ -5,4 +5,5 @@ const listOfTasks = [];
 
 addButton.addEventListener('click', () => {
     listOfTasks.push(input.value);
+    input.value = "";
 });
