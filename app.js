@@ -2,11 +2,8 @@ const input = document.querySelector("input")
 const addButton = document.querySelector("#addButton");
 const ul = document.querySelector("ul");
 
-// const listOfTasks = [];
-
 addButton.addEventListener('click', () => {
     if ((input.value).trim() !== "") {
-        // listOfTasks.push(input.value);
         const newLI = document.createElement('li');
         ul.appendChild(newLI);
 
@@ -29,7 +26,7 @@ addButton.addEventListener('click', () => {
     for (let li of lis) {
         const checkbox = li.children[0];
         const label = li.children[1];
-        checkbox.addEventListener('change', () => {
+        checkbox.addEventListener('change', (event) => {
             if (event.target.checked) {
                 label.style.textDecoration = "line-through";
             } else {
