@@ -10,8 +10,9 @@ addButton.addEventListener('click', () => {
         const newLI = document.createElement('li');
         ul.appendChild(newLI);
 
-        // const checkbox = document.createElement('input[type="checkbox"]');
-        // newLI.append(checkbox);
+        const checkbox = document.createElement('input');
+        checkbox.setAttribute('type', 'checkbox');
+        newLI.append(checkbox);
 
         const label = document.createElement('label');
         newLI.append(label);
@@ -26,7 +27,7 @@ addButton.addEventListener('click', () => {
 
     const lis = document.querySelectorAll('li');
     for (let li of lis) {
-        const deleteButton = li.children[1];
+        const deleteButton = li.children[2];
         deleteButton.addEventListener('click', () => {
             li.parentElement.removeChild(li);
         });
