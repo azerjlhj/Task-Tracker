@@ -18,7 +18,10 @@ addButton.addEventListener('click', () => {
 
     const lis = document.querySelectorAll('li');
     for (let li of lis) {
-        console.log("I am an li!")
+        const deleteButton = li.children[0];
+        deleteButton.addEventListener('click', () => {
+            li.parentElement.removeChild(li);
+        });
     }
 });
 
