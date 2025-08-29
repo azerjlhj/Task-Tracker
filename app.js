@@ -28,8 +28,13 @@ addButton.addEventListener('click', () => {
     const lis = document.querySelectorAll('li');
     for (let li of lis) {
         const checkbox = li.children[0];
-        checkbox.addEventListener('click', () => {
-            
+        const label = li.children[1];
+        checkbox.addEventListener('change', () => {
+            if (event.target.checked) {
+                label.style.textDecoration = "line-through";
+            } else {
+                label.style.textDecoration = "none";
+            }
         });
 
         const deleteButton = li.children[2];
