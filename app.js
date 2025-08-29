@@ -9,16 +9,24 @@ addButton.addEventListener('click', () => {
         // listOfTasks.push(input.value);
         const newLI = document.createElement('li');
         ul.appendChild(newLI);
-        newLI.innerText = input.value;
+
+        // const checkbox = document.createElement('input[type="checkbox"]');
+        // newLI.append(checkbox);
+
+        const label = document.createElement('label');
+        newLI.append(label);
+        label.innerText = input.value;
+        input.value = "";
+
         const deleteButton = document.createElement('button');
         deleteButton.innerText = "Delete";
         newLI.append(deleteButton);
-        input.value = "";
+        
     }
 
     const lis = document.querySelectorAll('li');
     for (let li of lis) {
-        const deleteButton = li.children[0];
+        const deleteButton = li.children[1];
         deleteButton.addEventListener('click', () => {
             li.parentElement.removeChild(li);
         });
