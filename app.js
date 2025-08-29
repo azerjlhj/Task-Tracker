@@ -27,6 +27,11 @@ addButton.addEventListener('click', () => {
 
     const lis = document.querySelectorAll('li');
     for (let li of lis) {
+        const checkbox = li.children[0];
+        checkbox.addEventListener('click', () => {
+            
+        });
+
         const deleteButton = li.children[2];
         deleteButton.addEventListener('click', () => {
             li.parentElement.removeChild(li);
