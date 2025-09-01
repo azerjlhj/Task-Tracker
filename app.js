@@ -17,7 +17,7 @@ addButton.addEventListener('click', () => {
         input.value = "";
 
         const deleteButton = document.createElement('button');
-        deleteButton.innerText = "Delete";
+        deleteButton.innerHTML = "<i class='fa-solid fa-trash-can'></i>";
         newLI.append(deleteButton);
         
     }
