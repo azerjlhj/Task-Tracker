@@ -39,6 +39,7 @@ ul {
 li {
     display: flex;
     max-width: 400px;
+    align-items: center;
 }
 
 li > button {
@@ -47,3 +48,18 @@ li > button {
     background-color: transparent;
 }
 
+input[type="checkbox"] {
+    appearance: none;      /* Remove default check */
+    width: 20px;
+    height: 20px;
+    border: 2px solid #555;   /* Border color */
+    border-radius: 6px;       /* Rounded like in your screenshot */
+    background-color: #fff;   /* Default background */
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+input[type="checkbox"]:checked {
+    background-color: #777;   /* Background color when checked */
+    border-color: #777;       /* Border color when checked */
+}
