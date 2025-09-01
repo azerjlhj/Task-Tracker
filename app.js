@@ -2,8 +2,13 @@ const input = document.querySelector("input")
 const addButton = document.querySelector("#addButton");
 const ul = document.querySelector("ul");
 
+const tasks = [];
+
 addButton.addEventListener('click', () => {
     if ((input.value).trim() !== "") {
+        tasks.push(input.value);
+        console.log(tasks);
+
         const newLI = document.createElement('li');
         ul.appendChild(newLI);
 
