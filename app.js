@@ -34,8 +34,10 @@ addButton.addEventListener('click', () => {
         checkbox.addEventListener('change', (event) => {
             if (event.target.checked) {
                 label.style.textDecoration = "line-through";
+                console.log(`${label.textContent} is checked!`);
             } else {
                 label.style.textDecoration = "none";
+                console.log(`${label.textContent} is unchecked!`);
             }
         });
 
