@@ -8,7 +8,12 @@ const totalTasks = [...incompletedTasks, ...completedTasks];
 
 addButton.addEventListener('click', () => {
     addNewTask();
+});
+
+function addNewTask() {
     if ((input.value).trim() !== "") {
+        incompletedTasks.push(input.value);
+        console.log(incompletedTasks);
 
         const newLI = document.createElement('li');
         ul.appendChild(newLI);
@@ -25,24 +30,14 @@ addButton.addEventListener('click', () => {
         const deleteButton = document.createElement('button');
         deleteButton.innerHTML = "<i class='fa-solid fa-trash-can'></i>";
         newLI.append(deleteButton);
-        
-    }
-
-    const lis = document.querySelectorAll('li');
-    
-});
-
-function addNewTask() {
-    if ((input.value).trim() !== "") {
-        incompletedTasks.push(input.value);
-        console.log(incompletedTasks);
     } else {
         alert('The text input field is empty. Please type the task to do!');
     }
 }
 
 function updateDisplay() {
-    for (let task of totalTasks) {
+    const lis = document.querySelectorAll('li');
+    for (let li of lis) {
         const checkbox = li.children[0];
         const label = li.children[1];
         checkbox.addEventListener('change', (event) => {
