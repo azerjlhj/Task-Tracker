@@ -38,6 +38,7 @@ function addNewTask() {
                 if (!completedTasks.includes(label.textContent)) {
                     completedTasks.push(label.textContent);
                 }
+                ul.appendChild(newLI);
             } else {
                 label.style.textDecoration = "none";
                 completedTasks.splice(completedTasks.indexOf(label.textContent), 1);
