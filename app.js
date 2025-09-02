@@ -30,6 +30,8 @@ function addNewTask() {
         const deleteButton = document.createElement('button');
         deleteButton.innerHTML = "<i class='fa-solid fa-trash-can'></i>";
         newLI.append(deleteButton);
+
+        updateDisplay();
     } else {
         alert('The text input field is empty. Please type the task to do!');
     }
@@ -62,6 +64,6 @@ function updateDisplay() {
         deleteButton.addEventListener('click', () => {
             li.parentElement.removeChild(li);
         });
-    }
+    }   
 }
 
