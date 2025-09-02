@@ -46,13 +46,10 @@ function addNewTask() {
                     incompletedTasks.push(label.textContent);
                 }
             }
-            console.log("Incomplete Tasks:", incompletedTasks);
-            console.log("Completed Tasks:", completedTasks);
         });
 
         deleteButton.addEventListener('click', () => {
             newLI.remove();
-            // also clean up arrays
             incompletedTasks.splice(incompletedTasks.indexOf(label.textContent), 1);
             completedTasks.splice(completedTasks.indexOf(label.textContent), 1);
         });
